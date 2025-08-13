@@ -1,0 +1,53 @@
+<!-- Page Content -->
+<div class="container">
+
+    <%- include('./slides')%>
+    <div class="space20"></div>
+    <div class="row main-left">
+        <%- include('./leftmenu')%>
+        <div class="col-md-9">
+            <div class="panel panel-default">
+                <div class="panel-heading" style="background-color:#337AB7; color:white;" >
+                    <h2 style="margin-top:0px; margin-bottom:0px;"> Tin Tức</h2>
+                </div>
+
+                <div class="panel-body">
+                    <%listObj.forEach((obj)=>{%>
+                    <!-- item -->
+                    <div class="row-item row">
+                        <h3>
+                            <a href="#"><%=obj.theloai.Ten%>></a> |
+                            <%obj.loaitins.forEach((loaitin)=>{%>
+                            <small>
+                                <a href="/tintuc/loaitin/<%=loaitin.id%>">
+                                    <i><%=loaitin.Ten%></i>
+                                </a>/</small>
+                            <%})%>
+                        </h3>
+                        <div class="col-md-12 border-right">
+                            <div class="col-md-3">
+                                <a href="/tintuc/chitiet/<%=obj.tinNoiBat.id%>">
+                                    <img class="img-responsive" style="width: 320px; height: 150px;" src="/image/tintuc/<%=obj.tinNoiBat.Hinh%>" alt="">
+                                </a>
+                            </div>
+
+                            <div class="col-md-9">
+                                <h3><%=obj.tinNoiBat.TieuDe%></h3>
+                                <p><%-obj.tinNoiBat.TomTat%></p>
+                                <a class="btn btn-primary" href="/tintuc/chitiet/<%=obj.tinNoiBat.id%>">Xem Thêm
+                                     <span class="glyphicon glyphicon-chevron-right"></span></a>
+                            </div>
+
+                        </div>
+
+                        <div class="break"></div>
+                    </div>
+                    <!-- end item -->
+                    <%})%>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- /.row -->
+</div>
+<!-- end Page Content -->

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title> Trang giới thiệu</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="/css/shop-homepage.css" rel="stylesheet">
+    <link href="/css/my.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <%- include('./nav')%>
+
+    <!-- Page Content -->
+    <div class="container">
+
+    	<!-- slider -->
+    	<%- include('./slides')%>
+        <!-- end slide -->
+
+        <div class="space20"></div>
+
+
+        <div class="row main-left">
+            <%- include('./leftmenu')%>
+
+            <div class="col-md-9">
+	            <div class="panel panel-default">            
+	            	<div class="panel-heading" style="background-color:#337AB7; color:white;" >
+	            		<h2 style="margin-top:0px; margin-bottom:0px;">Giới thiệu</h2>
+	            	</div>
+
+	            	<div class="panel-body">
+	            		<!-- item -->
+					   <p>
+                        Chào mừng bạn đến với Trang tin tức, nơi cập nhật nhanh chóng, chính xác và đa chiều về những sự kiện nóng hổi trong nước và quốc tế. Chúng tôi cam kết mang đến cho bạn những tin tức mới nhất về thời sự, kinh tế, công nghệ, giải trí, thể thao và nhiều lĩnh vực khác.
+
+                        Với đội ngũ biên tập viên chuyên nghiệp và nguồn tin đáng tin cậy, Trang tin tức không chỉ cung cấp thông tin mà còn giúp bạn hiểu rõ bối cảnh, phân tích sâu sắc và góc nhìn đa chiều về các vấn đề quan trọng.
+                        
+                        Hãy theo dõi chúng tôi mỗi ngày để không bỏ lỡ bất kỳ tin tức quan trọng nào!
+
+					   	
+					   </p>
+
+					</div>
+	            </div>
+        	</div>
+        </div>
+        <!-- /.row -->
+    </div>
+    <!-- end Page Content -->
+
+    <!-- Footer -->
+    <hr>
+    <%- include('./footer')%>
+    <!-- end Footer -->
+    <!-- jQuery -->
+    <script src="/js/jquery.js"></script>
+    <!-- Bootstrap Core JavaScript -->
+    <script src="/js/bootstrap.min.js"></script>
+    <script src="/js/my.js"></script>
+
+</body>
+
+</html>
